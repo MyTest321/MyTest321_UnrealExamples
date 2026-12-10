@@ -42,7 +42,7 @@
 ![](./screenshots/Snipaste_2026-12-10_10-22-23_UX.png)
 
 2. UI(Designer) using UX Layout by **NameSlot**
-![](./screenshots/Snipaste_2026-12-10_10-22-23_UX_BlueprintGraph.png)
+![](./screenshots/Snipaste_2026-12-10_10-22-23_UX_DesignerGraph.png)
 
 3. UI(Blueprint) base on a custom C++ class(Logic Only), driven by **BlueprintImplementableEvent** / **BlueprintCallable**
 ![](./screenshots/Snipaste_2026-12-10_10-22-23_UX_BlueprintGraph.png)
