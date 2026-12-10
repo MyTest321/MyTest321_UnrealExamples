@@ -1,0 +1,74 @@
+[
+	{
+		"Name": "CuddleTeamLeader",
+		"ID": "101",
+		"OfferType": "Featured",
+		"ItemQuality": "Orange",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"DBF916B74B1C793379D1B7BC3197CD3C\", \"Outfit\")",
+		"Price": 2000,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/cuddle_team_leader_transparent_best_effort.cuddle_team_leader_transparent_best_effort"
+	},
+	{
+		"Name": "PartyAnimal",
+		"ID": "102",
+		"OfferType": "Featured",
+		"ItemQuality": "Purple",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"98D8FEA74EAE5282D63F71BFD4E7E479\", \"Harvesting Tool\")",
+		"Price": 1500,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/party_animal_transparent_best_effort.party_animal_transparent_best_effort"
+	},
+	{
+		"Name": "PinkFlaminGo",
+		"ID": "201",
+		"OfferType": "Normal",
+		"ItemQuality": "Purple",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"31EB47204DB8ECA69F5D36AC815D742E\", \"Harvesting Tool\")",
+		"Price": 1500,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/pink_flamingo_transparent_best_effort.pink_flamingo_transparent_best_effort"
+	},
+	{
+		"Name": "Prismatic",
+		"ID": "202",
+		"OfferType": "Normal",
+		"ItemQuality": "Blue",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"AE0FBB9844F19BC2542BC5B034AD4D66\", \"Glider\")",
+		"Price": 800,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/prismatic_transparent_best_effort.prismatic_transparent_best_effort"
+	},
+	{
+		"Name": "AssaultTrooper",
+		"ID": "203",
+		"OfferType": "Normal",
+		"ItemQuality": "Green",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"7177ACA048030AA676FF67A42131044A\", \"Outfit\")",
+		"Price": 800,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/assault_trooper_transparent_best_effort.assault_trooper_transparent_best_effort"
+	},
+	{
+		"Name": "BriteBomber",
+		"ID": "204",
+		"OfferType": "Normal",
+		"ItemQuality": "Blue",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"197C1146480462971BC091A7C95CC8E5\", \"Outfit\")",
+		"Price": 1200,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/brite_bomber_transparent_best_effort.brite_bomber_transparent_best_effort"
+	},
+	{
+		"Name": "Vovager",
+		"ID": "205",
+		"OfferType": "Normal",
+		"ItemQuality": "Blue",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"C141A4C64312D2FD0E45018A30781FB3\", \"Glider\")",
+		"Price": 800,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/voyager_transparent_best_effort.voyager_transparent_best_effort"
+	},
+	{
+		"Name": "GunShow",
+		"ID": "206",
+		"OfferType": "Normal",
+		"ItemQuality": "Green",
+		"Description": "NSLOCTEXT(\"[E331A849C7FBE302DF130784C0983B13]\", \"DDA7D6BB4B55CA87D70E51A408BC01AB\", \"Emote\")",
+		"Price": 800,
+		"Icon": "/Game/ThirdPerson/UI/Images/MyShop/ChatGPT_fortnite_shop_UI_sliced_assets_1920x1080/03_item_sprites/gun_show_transparent_best_effort.gun_show_transparent_best_effort"
+	}
+]

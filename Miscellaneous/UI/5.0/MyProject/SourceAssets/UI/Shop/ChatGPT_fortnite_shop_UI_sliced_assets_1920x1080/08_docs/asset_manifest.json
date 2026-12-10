@@ -1,0 +1,610 @@
+[
+  {
+    "path": "00_reference/original_1920x1080.png",
+    "bytes": 1641344,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "path": "01_background/optional_dark_overlay.png",
+    "bytes": 15258,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "path": "01_background/shop_background_reconstructed_1920x1080.png",
+    "bytes": 479242,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "path": "02_nineslice/epic_purple_border_96x96_9slice.png",
+    "bytes": 350,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/epic_purple_nameband_96x64_9slice.png",
+    "bytes": 175,
+    "dimensions": [
+      96,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/epic_purple_panel_96x96_9slice.png",
+    "bytes": 4075,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/header_blue_bar_128x64_9slice.png",
+    "bytes": 222,
+    "dimensions": [
+      128,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/header_left_wedge_260x62_nonslice.png",
+    "bytes": 304,
+    "dimensions": [
+      260,
+      62
+    ]
+  },
+  {
+    "path": "02_nineslice/legendary_orange_border_96x96_9slice.png",
+    "bytes": 352,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/legendary_orange_nameband_96x64_9slice.png",
+    "bytes": 175,
+    "dimensions": [
+      96,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/legendary_orange_panel_96x96_9slice.png",
+    "bytes": 4754,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/price_bar_navy_96x64_9slice.png",
+    "bytes": 174,
+    "dimensions": [
+      96,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/rare_blue_border_96x96_9slice.png",
+    "bytes": 350,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/rare_blue_nameband_96x64_9slice.png",
+    "bytes": 175,
+    "dimensions": [
+      96,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/rare_blue_panel_96x96_9slice.png",
+    "bytes": 4545,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/subtitle_dark_96x32_9slice.png",
+    "bytes": 134,
+    "dimensions": [
+      96,
+      32
+    ]
+  },
+  {
+    "path": "02_nineslice/uncommon_green_border_96x96_9slice.png",
+    "bytes": 349,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "02_nineslice/uncommon_green_nameband_96x64_9slice.png",
+    "bytes": 174,
+    "dimensions": [
+      96,
+      64
+    ]
+  },
+  {
+    "path": "02_nineslice/uncommon_green_panel_96x96_9slice.png",
+    "bytes": 3967,
+    "dimensions": [
+      96,
+      96
+    ]
+  },
+  {
+    "path": "03_item_sprites/assault_trooper_transparent_best_effort.png",
+    "bytes": 51112,
+    "dimensions": [
+      240,
+      180
+    ]
+  },
+  {
+    "path": "03_item_sprites/assault_trooper_trimmed.png",
+    "bytes": 44750,
+    "dimensions": [
+      182,
+      175
+    ]
+  },
+  {
+    "path": "03_item_sprites/brite_bomber_transparent_best_effort.png",
+    "bytes": 60640,
+    "dimensions": [
+      244,
+      197
+    ]
+  },
+  {
+    "path": "03_item_sprites/brite_bomber_trimmed.png",
+    "bytes": 47468,
+    "dimensions": [
+      182,
+      183
+    ]
+  },
+  {
+    "path": "03_item_sprites/cuddle_team_leader_transparent_best_effort.png",
+    "bytes": 205453,
+    "dimensions": [
+      370,
+      481
+    ]
+  },
+  {
+    "path": "03_item_sprites/cuddle_team_leader_trimmed.png",
+    "bytes": 198864,
+    "dimensions": [
+      331,
+      471
+    ]
+  },
+  {
+    "path": "03_item_sprites/gun_show_transparent_best_effort.png",
+    "bytes": 41095,
+    "dimensions": [
+      229,
+      196
+    ]
+  },
+  {
+    "path": "03_item_sprites/gun_show_trimmed.png",
+    "bytes": 31940,
+    "dimensions": [
+      165,
+      176
+    ]
+  },
+  {
+    "path": "03_item_sprites/party_animal_transparent_best_effort.png",
+    "bytes": 165493,
+    "dimensions": [
+      367,
+      472
+    ]
+  },
+  {
+    "path": "03_item_sprites/party_animal_trimmed.png",
+    "bytes": 158691,
+    "dimensions": [
+      337,
+      427
+    ]
+  },
+  {
+    "path": "03_item_sprites/pink_flamingo_transparent_best_effort.png",
+    "bytes": 49409,
+    "dimensions": [
+      241,
+      179
+    ]
+  },
+  {
+    "path": "03_item_sprites/pink_flamingo_trimmed.png",
+    "bytes": 45793,
+    "dimensions": [
+      228,
+      170
+    ]
+  },
+  {
+    "path": "03_item_sprites/prismatic_transparent_best_effort.png",
+    "bytes": 73254,
+    "dimensions": [
+      283,
+      170
+    ]
+  },
+  {
+    "path": "03_item_sprites/prismatic_trimmed.png",
+    "bytes": 67398,
+    "dimensions": [
+      276,
+      144
+    ]
+  },
+  {
+    "path": "03_item_sprites/voyager_transparent_best_effort.png",
+    "bytes": 82924,
+    "dimensions": [
+      279,
+      184
+    ]
+  },
+  {
+    "path": "03_item_sprites/voyager_trimmed.png",
+    "bytes": 71757,
+    "dimensions": [
+      271,
+      148
+    ]
+  },
+  {
+    "path": "04_icons/owned_checkmark_green.png",
+    "bytes": 3527,
+    "dimensions": [
+      47,
+      46
+    ]
+  },
+  {
+    "path": "04_icons/vbucks_large_isolated.png",
+    "bytes": 5425,
+    "dimensions": [
+      47,
+      47
+    ]
+  },
+  {
+    "path": "04_icons/vbucks_small_isolated.png",
+    "bytes": 4341,
+    "dimensions": [
+      44,
+      43
+    ]
+  },
+  {
+    "path": "05_text/brite_price_isolated.png",
+    "bytes": 6748,
+    "dimensions": [
+      86,
+      42
+    ]
+  },
+  {
+    "path": "05_text/brite_title_isolated.png",
+    "bytes": 17030,
+    "dimensions": [
+      187,
+      37
+    ]
+  },
+  {
+    "path": "05_text/brite_type_isolated.png",
+    "bytes": 6305,
+    "dimensions": [
+      77,
+      35
+    ]
+  },
+  {
+    "path": "05_text/cuddle_price_isolated.png",
+    "bytes": 11391,
+    "dimensions": [
+      117,
+      55
+    ]
+  },
+  {
+    "path": "05_text/cuddle_title_isolated.png",
+    "bytes": 38828,
+    "dimensions": [
+      366,
+      56
+    ]
+  },
+  {
+    "path": "05_text/cuddle_type_isolated.png",
+    "bytes": 6693,
+    "dimensions": [
+      93,
+      39
+    ]
+  },
+  {
+    "path": "05_text/daily_items_isolated.png",
+    "bytes": 14118,
+    "dimensions": [
+      204,
+      39
+    ]
+  },
+  {
+    "path": "05_text/daily_timer_isolated.png",
+    "bytes": 9773,
+    "dimensions": [
+      122,
+      35
+    ]
+  },
+  {
+    "path": "05_text/featured_items_isolated.png",
+    "bytes": 17419,
+    "dimensions": [
+      217,
+      38
+    ]
+  },
+  {
+    "path": "05_text/featured_timer_isolated.png",
+    "bytes": 6375,
+    "dimensions": [
+      95,
+      36
+    ]
+  },
+  {
+    "path": "05_text/flamingo_price_isolated.png",
+    "bytes": 6861,
+    "dimensions": [
+      82,
+      45
+    ]
+  },
+  {
+    "path": "05_text/flamingo_title_isolated.png",
+    "bytes": 20733,
+    "dimensions": [
+      230,
+      43
+    ]
+  },
+  {
+    "path": "05_text/flamingo_type_isolated.png",
+    "bytes": 13048,
+    "dimensions": [
+      199,
+      35
+    ]
+  },
+  {
+    "path": "05_text/gun_owned_isolated.png",
+    "bytes": 7019,
+    "dimensions": [
+      108,
+      33
+    ]
+  },
+  {
+    "path": "05_text/gun_title_isolated.png",
+    "bytes": 12974,
+    "dimensions": [
+      132,
+      39
+    ]
+  },
+  {
+    "path": "05_text/gun_type_isolated.png",
+    "bytes": 4938,
+    "dimensions": [
+      72,
+      37
+    ]
+  },
+  {
+    "path": "05_text/party_price_isolated.png",
+    "bytes": 10547,
+    "dimensions": [
+      117,
+      54
+    ]
+  },
+  {
+    "path": "05_text/party_title_isolated.png",
+    "bytes": 27874,
+    "dimensions": [
+      258,
+      57
+    ]
+  },
+  {
+    "path": "05_text/party_type_isolated.png",
+    "bytes": 12926,
+    "dimensions": [
+      190,
+      38
+    ]
+  },
+  {
+    "path": "05_text/prismatic_price_isolated.png",
+    "bytes": 4975,
+    "dimensions": [
+      72,
+      44
+    ]
+  },
+  {
+    "path": "05_text/prismatic_title_isolated.png",
+    "bytes": 16985,
+    "dimensions": [
+      183,
+      42
+    ]
+  },
+  {
+    "path": "05_text/prismatic_type_isolated.png",
+    "bytes": 4985,
+    "dimensions": [
+      70,
+      34
+    ]
+  },
+  {
+    "path": "05_text/trooper_price_isolated.png",
+    "bytes": 6190,
+    "dimensions": [
+      78,
+      44
+    ]
+  },
+  {
+    "path": "05_text/trooper_title_isolated.png",
+    "bytes": 24343,
+    "dimensions": [
+      232,
+      43
+    ]
+  },
+  {
+    "path": "05_text/trooper_type_isolated.png",
+    "bytes": 5229,
+    "dimensions": [
+      81,
+      32
+    ]
+  },
+  {
+    "path": "05_text/voyager_price_isolated.png",
+    "bytes": 5032,
+    "dimensions": [
+      78,
+      40
+    ]
+  },
+  {
+    "path": "05_text/voyager_title_isolated.png",
+    "bytes": 13216,
+    "dimensions": [
+      149,
+      41
+    ]
+  },
+  {
+    "path": "05_text/voyager_type_isolated.png",
+    "bytes": 4735,
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "06_raw_crops/assault_trooper_raw_art_region.png",
+    "bytes": 49830,
+    "dimensions": [
+      240,
+      180
+    ]
+  },
+  {
+    "path": "06_raw_crops/brite_bomber_raw_art_region.png",
+    "bytes": 59622,
+    "dimensions": [
+      244,
+      197
+    ]
+  },
+  {
+    "path": "06_raw_crops/cuddle_team_leader_raw_art_region.png",
+    "bytes": 201999,
+    "dimensions": [
+      370,
+      481
+    ]
+  },
+  {
+    "path": "06_raw_crops/gun_show_raw_art_region.png",
+    "bytes": 39184,
+    "dimensions": [
+      229,
+      196
+    ]
+  },
+  {
+    "path": "06_raw_crops/party_animal_raw_art_region.png",
+    "bytes": 162195,
+    "dimensions": [
+      367,
+      472
+    ]
+  },
+  {
+    "path": "06_raw_crops/pink_flamingo_raw_art_region.png",
+    "bytes": 47872,
+    "dimensions": [
+      241,
+      179
+    ]
+  },
+  {
+    "path": "06_raw_crops/prismatic_raw_art_region.png",
+    "bytes": 72100,
+    "dimensions": [
+      283,
+      170
+    ]
+  },
+  {
+    "path": "06_raw_crops/voyager_raw_art_region.png",
+    "bytes": 81685,
+    "dimensions": [
+      279,
+      184
+    ]
+  },
+  {
+    "path": "07_scene_preview/extracted_items_contact_sheet.jpg",
+    "bytes": 231579
+  },
+  {
+    "path": "07_scene_preview/reconstructed_scene_preview.jpg",
+    "bytes": 282641
+  },
+  {
+    "path": "08_docs/README_中文_切图说明.md",
+    "bytes": 2843
+  },
+  {
+    "path": "08_docs/layout_and_9slice.json",
+    "bytes": 7323
+  }
+]

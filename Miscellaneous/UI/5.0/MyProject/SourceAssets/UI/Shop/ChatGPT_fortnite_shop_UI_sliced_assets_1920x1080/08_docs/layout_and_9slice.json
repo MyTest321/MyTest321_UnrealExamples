@@ -1,0 +1,385 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "background": "01_background/shop_background_reconstructed_1920x1080.png",
+  "source_screen": "00_reference/original_1920x1080.png",
+  "scale_policy": "Use CanvasScaler reference resolution 1920x1080; positions from top-left origin, screen pixels.",
+  "headers": [
+    {
+      "name": "FEATURED ITEMS",
+      "rect": [
+        26,
+        164,
+        909,
+        219
+      ]
+    },
+    {
+      "name": "DAILY ITEMS",
+      "rect": [
+        975,
+        164,
+        1883,
+        219
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "cuddle_team_leader",
+      "label": "CUDDLE TEAM LEADER",
+      "r": "legendary_orange",
+      "rect": [
+        26,
+        246,
+        454,
+        926
+      ],
+      "item": [
+        54,
+        263,
+        424,
+        744
+      ],
+      "type": "Outfit",
+      "price": "2000",
+      "pane": "large",
+      "sprite_source_trim": [
+        17,
+        7,
+        348,
+        478
+      ]
+    },
+    {
+      "id": "party_animal",
+      "label": "PARTY ANIMAL",
+      "r": "epic_purple",
+      "rect": [
+        482,
+        246,
+        911,
+        926
+      ],
+      "item": [
+        516,
+        272,
+        883,
+        744
+      ],
+      "type": "Harvesting Tool",
+      "price": "1500",
+      "pane": "large",
+      "sprite_source_trim": [
+        22,
+        42,
+        359,
+        469
+      ]
+    },
+    {
+      "id": "pink_flamingo",
+      "label": "PINK FLAMINGO",
+      "r": "epic_purple",
+      "rect": [
+        974,
+        246,
+        1257,
+        572
+      ],
+      "item": [
+        1007,
+        259,
+        1248,
+        438
+      ],
+      "type": "Harvesting Tool",
+      "price": "1500",
+      "pane": "small_top",
+      "sprite_source_trim": [
+        7,
+        3,
+        235,
+        173
+      ]
+    },
+    {
+      "id": "prismatic",
+      "label": "PRISMATIC",
+      "r": "rare_blue",
+      "rect": [
+        1283,
+        246,
+        1575,
+        572
+      ],
+      "item": [
+        1287,
+        264,
+        1570,
+        434
+      ],
+      "type": "Glider",
+      "price": "800",
+      "pane": "small_top",
+      "sprite_source_trim": [
+        7,
+        22,
+        283,
+        166
+      ]
+    },
+    {
+      "id": "assault_trooper",
+      "label": "ASSAULT TROOPER",
+      "r": "uncommon_green",
+      "rect": [
+        1596,
+        246,
+        1885,
+        572
+      ],
+      "item": [
+        1630,
+        253,
+        1870,
+        433
+      ],
+      "type": "Outfit",
+      "price": "800",
+      "pane": "small_top",
+      "sprite_source_trim": [
+        21,
+        3,
+        203,
+        178
+      ]
+    },
+    {
+      "id": "brite_bomber",
+      "label": "BRITE BOMBER",
+      "r": "rare_blue",
+      "rect": [
+        973,
+        595,
+        1258,
+        926
+      ],
+      "item": [
+        1000,
+        603,
+        1244,
+        800
+      ],
+      "type": "Outfit",
+      "price": "1200",
+      "pane": "small_bottom",
+      "sprite_source_trim": [
+        4,
+        5,
+        186,
+        188
+      ]
+    },
+    {
+      "id": "voyager",
+      "label": "VOYAGER",
+      "r": "rare_blue",
+      "rect": [
+        1282,
+        596,
+        1574,
+        926
+      ],
+      "item": [
+        1290,
+        619,
+        1569,
+        803
+      ],
+      "type": "Glider",
+      "price": "800",
+      "pane": "small_bottom",
+      "sprite_source_trim": [
+        3,
+        20,
+        274,
+        168
+      ]
+    },
+    {
+      "id": "gun_show",
+      "label": "GUN SHOW",
+      "r": "uncommon_green",
+      "rect": [
+        1596,
+        595,
+        1884,
+        926
+      ],
+      "item": [
+        1633,
+        607,
+        1862,
+        803
+      ],
+      "type": "Emote",
+      "price": null,
+      "pane": "small_bottom",
+      "sprite_source_trim": [
+        26,
+        14,
+        191,
+        190
+      ]
+    }
+  ],
+  "nine_slice": {
+    "02_nineslice/legendary_orange_panel_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/legendary_orange_border_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/legendary_orange_nameband_96x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/epic_purple_panel_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/epic_purple_border_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/epic_purple_nameband_96x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/rare_blue_panel_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/rare_blue_border_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/rare_blue_nameband_96x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/uncommon_green_panel_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/uncommon_green_border_96x96_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/uncommon_green_nameband_96x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "style": "9slice",
+      "note": "Reconstructed from colors, not exact unseen pixels."
+    },
+    "02_nineslice/price_bar_navy_96x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "02_nineslice/header_blue_bar_128x64_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "02_nineslice/subtitle_dark_96x32_9slice.png": {
+      "pixel_borders_L_B_R_T": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  }
+}
